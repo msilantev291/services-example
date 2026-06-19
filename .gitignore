@@ -1,0 +1,11 @@
+*/.gradle/
+*/gradle/
+*/gradlew
+*/gradlew.bat
+*/build/
+
+*/.idea/
+
+*/.settings/
+*/.classpath
+*/.project

@@ -1,0 +1,13 @@
+spring:
+  liquibase:
+    change-log: classpath:db/database_changelog-master.yaml
+    user: test
+    password: test
+  datasource:
+    username: test
+    password: test
+
+  kafka:
+    bootstrap-servers: localhost:9092
+    producer:
+      topic: create-candidate
